@@ -8,12 +8,12 @@
 
 A local file intelligence lab that runs entirely in your browser. Drop any file to learn what it *really* is, fingerprint it, look inside it, and export a report. Nothing is ever uploaded.
 
-[![Tests](https://github.com/YOUR-USERNAME/bytesage/actions/workflows/tests.yml/badge.svg)](https://github.com/YOUR-USERNAME/bytesage/actions/workflows/tests.yml)
-[![Live demo](https://img.shields.io/badge/live%20demo-online-2dd4bf)](https://YOUR-USERNAME.github.io/bytesage/)
+[![Tests](https://github.com/Ahmadumar-code/bytesage/actions/workflows/tests.yml/badge.svg)](https://github.com/Ahmadumar-code/bytesage/actions/workflows/tests.yml)
+[![Live demo](https://img.shields.io/badge/live%20demo-online-2dd4bf)](https://Ahmadumar-code.github.io/bytesage/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![No dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 
-**[Try it live →](https://YOUR-USERNAME.github.io/bytesage/)**
+**[Try it live →](https://Ahmadumar-code.github.io/bytesage/)**
 
 <img src="docs/screenshots/overview.png" alt="ByteSage overview: a PNG disguised as a PDF is flagged" width="900">
 
@@ -53,12 +53,12 @@ A local file intelligence lab that runs entirely in your browser. Drop any file 
 
 ## Getting started
 
-**Online:** open the [live demo](https://YOUR-USERNAME.github.io/bytesage/).
+**Online:** open the [live demo](https://Ahmadumar-code.github.io/bytesage/).
 
 **Locally:**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/bytesage.git
+git clone https://github.com/Ahmadumar-code/bytesage.git
 cd bytesage
 # then just open index.html in Chrome, Edge or Firefox
 ```
