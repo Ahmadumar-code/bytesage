@@ -1,0 +1,15 @@
+{
+  "name": "ByteSage: Local File Intelligence Lab",
+  "short_name": "ByteSage",
+  "description": "Drop any file to see its true type, hashes, content stats, byte structure and a preview. Nothing leaves your computer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1118",
+  "theme_color": "#0b1118",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

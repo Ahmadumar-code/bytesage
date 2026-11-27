@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ByteSage</title>
+  <meta name="description" content="ByteSage — a local file intelligence lab. Drop any file to see its true type, hashes, content stats, byte structure and a preview. Nothing leaves your computer.">
+  <meta name="theme-color" content="#0b1118">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 2l12 7v14l-12 7-12-7V9z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="16" cy="16" r="5" fill="currentColor"/>
+        <circle cx="17.6" cy="14.4" r="1.6" fill="var(--bg)"/>
+      </svg>
+      <div>
+        <h1>ByteSage</h1>
+        <p class="tagline">Every file has a story. ByteSage reads it.</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="privacy-pill" title="Files are read by your browser only. Nothing is uploaded.">🔒 100% local</span>
+      <button id="install-btn" class="btn" type="button" hidden>⬇ Install app</button>
+      <button id="theme-toggle" class="btn ghost" type="button">☀️ Light</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Add files: drop them here or press Enter to browse">
+        <div class="dz-icon" aria-hidden="true">⬇</div>
+        <strong>Drop files here</strong>
+        <span>or click to browse · any type, many at once</span>
+        <input type="file" id="file-input" multiple hidden>
+      </div>
+      <button id="add-folder" class="btn ghost small folder-btn" type="button">📁 Add a whole folder</button>
+      <input type="file" id="folder-input" webkitdirectory multiple hidden>
+
+      <div class="list-head">
+        <h2>Files <span id="file-count" class="count">0</span></h2>
+        <button id="clear-all" class="link-btn" type="button" hidden>Clear all</button>
+      </div>
+      <ul id="file-list" class="file-list"></ul>
+    </aside>
+
+    <section class="panel" aria-label="Insights">
+      <nav class="views" role="tablist" aria-label="Mode">
+        <button type="button" role="tab" data-view="insight" class="active">🔍 Insight</button>
+        <button type="button" role="tab" data-view="compare">⚖️ Compare</button>
+        <button type="button" role="tab" data-view="history">🕘 History</button>
+      </nav>
+      <div id="tabs" class="tabs" role="tablist" aria-label="Insight sections" hidden></div>
+      <div id="panel-body" class="panel-body"></div>
+    </section>
+  </main>
+
+  <footer class="footer">ByteSage runs entirely in your browser. Your files never leave this computer.</footer>
+  <div id="drop-overlay" class="drop-overlay" aria-hidden="true"><div>Drop to analyse</div></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/core.js"></script>
+  <script src="js/detect.js"></script>
+  <script src="js/analyzers.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
